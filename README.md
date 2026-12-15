@@ -1,8 +1,20 @@
 # 100xnotes · AI & ML
 
-[**Open the 28-page handwritten crash course**](100xAI/Crash-Course.pdf) · [Download the PDF](https://github.com/MidNight91119/100xnotes/raw/refs/heads/main/100xAI/Crash-Course.pdf)
+[**Open the 28-page handwritten crash course**](100xAI/Crash-Course.pdf) · [Download the PDF](https://github.com/MidNight91119/100xnotes/raw/refs/heads/main/100xAI/Crash-Course.pdf) · [**Download the single Excalidraw practice board**](https://github.com/MidNight91119/100xnotes/raw/refs/heads/main/100xAI/Crash-Course.excalidraw)
 
 Use the clickable index on page 1 to jump to any of the 25 weeks. Cover the answer beside the star and explain the diagram from memory. Each page links to the longer lesson and practice files. On page 27, troubleshoot a library assistant that used an outdated borrowing rule. Check your four answers on page 28.
+
+### Practise the whole course on one board
+
+Open [Crash-Course.excalidraw](100xAI/Crash-Course.excalidraw) in Excalidraw and zoom in on **W00** at the top left. The first five rows cover the 25 weeks. The last row contains the library case and four challenges. Each exercise shows the matching PDF page.
+
+1. Drag three of the four colored tiles into the numbered slots. Leave one behind.
+2. Draw on the diagram and double-click **Answer here** to explain your reasoning.
+3. Check the key at the far right of your row. Give yourself one point per exercise if you got all three placements and the explanation right. Record your score and retry missed exercises tomorrow.
+
+Keep the original for repeat practice. Save your work to a separate local file so you have a copy even if browser storage fills up.
+
+## Full collection
 
 [**Open the full 230-page notebook**](100xAI/All-Weeks.pdf) · [Download all weekly packs](https://github.com/MidNight91119/100xnotes/archive/refs/heads/main.zip) · [Course index](https://100xschool.notion.site/AI-ML-2e3ffffa33e5806ba537f3c3965fe0c0)
 

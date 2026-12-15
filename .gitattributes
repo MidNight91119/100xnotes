@@ -1,0 +1,4 @@
+*.pdf binary
+*.excalidraw -text -diff
+*.md text eol=lf
+*.py text eol=lf

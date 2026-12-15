@@ -1,5 +1,9 @@
 # 100xnotes · AI & ML
 
+[**Open the 28-page handwritten crash course**](100xAI/Crash-Course.pdf) · [Download the PDF](https://github.com/MidNight91119/100xnotes/raw/refs/heads/main/100xAI/Crash-Course.pdf)
+
+Use the clickable index on page 1 to jump to any of the 25 weeks. Cover the answer beside the star and explain the diagram from memory. Each page links to the longer lesson and practice files. On page 27, troubleshoot a library assistant that used an outdated borrowing rule. Check your four answers on page 28.
+
 [**Open the full 230-page notebook**](100xAI/All-Weeks.pdf) · [Download all weekly packs](https://github.com/MidNight91119/100xnotes/archive/refs/heads/main.zip) · [Course index](https://100xschool.notion.site/AI-ML-2e3ffffa33e5806ba537f3c3965fe0c0)
 
 Each week pairs handwritten-style diagrams with a seven-frame Excalidraw board and a short Python exercise. Start with the sketch, try to reconstruct it on the board, then explain the result before checking the answer.
